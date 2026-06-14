@@ -10,7 +10,7 @@ st.caption("根据初盘/终盘盘口和赔率查询比赛数据")
 # 读取数据
 @st.cache_data
 def load_data():
-    df = pd.read_csv(r"C:\Users\46909\Desktop\worldcup_2006_2022_crow_compare.csv", encoding="utf-8")
+    df = pd.read_csv("worldcup_2006_2022_crow_compare.csv", encoding="utf-8")
     # 转换数值列
     for col in ['初盘_左值', '初盘_右值', '终盘_左值', '终盘_右值']:
         df[col] = pd.to_numeric(df[col], errors='coerce')
